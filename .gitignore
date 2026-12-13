@@ -1,0 +1,4 @@
+build/
+p2p_peer
+peer
+*.log
