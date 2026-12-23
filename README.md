@@ -21,7 +21,7 @@ A decentralized peer-to-peer (P2P) file-sharing and group chat application built
 * **Jira Board (`CAUP`):** Tracks Sprint 1–4 deliverables (`CAUP-3` to `CAUP-9`, marked **Done**).
 * **PR Ownership:** `PR #1` (`sprint-1-2-tahir`) covers UDP baseline, mesh discovery, and reliable chat; `PR #2` (`sprint-3-4-zarar`) covers chunking, failover, and documentation.
 * **Release Snapshot:** Tagged at `v1.1-se-cep`.
-* **Agentic SDLC Workflow:** AI-assisted tools were used at the SDLC level (prototyping, documentation alignment, traceability mapping, and automated CI checks via GitHub Actions), while the runtime `p2p_peer` engine remains intentionally deterministic in C++17 UDP for reliability and live demo stability.
+* **Automated SDLC & Engineering Workflow:** Automated build verification is configured via GitHub Actions CI (`.github/workflows/ci.yml`), alongside structured Jira tracking, PR reviews, and requirements-to-code traceability. The runtime `p2p_peer` engine is intentionally deterministic in C++17 UDP for reliability, checksum integrity, and stable live demonstration.
 
 ## Build & Run (Ubuntu / WSL CLI)
 
